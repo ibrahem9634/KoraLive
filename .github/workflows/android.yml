@@ -32,7 +32,7 @@ jobs:
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Extract V4
-        run: unzip -q KoraLive-Android-Project-v4.zip
+        run: unzip -q KoraLive-Android-Project-v5.zip
 
       - name: Build APK
         run: cd KoraLive && gradle assembleDebug
