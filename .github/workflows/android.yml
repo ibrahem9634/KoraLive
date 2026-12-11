@@ -1,5 +1,5 @@
 
-name: Build Kora Live APK
+name: KoraLive-Android-Project-v5-icon.zip
 
 on:
   workflow_dispatch:
